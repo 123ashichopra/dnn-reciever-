@@ -1,4 +1,7 @@
 # dnn-reciever-
+
+This repository is an extension of the 4x oversampled code: the DNN demodulator is added on top of the existing 4x oversampled receiver chain.
+
 this is a code for 4x oversampled recivers which has a dnn demodulator and performed on urspb210. 
 
 ## Run commands
